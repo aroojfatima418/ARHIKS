@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Friendship Diary — ARHIKS</title>
+  <link rel="stylesheet" href="diary.css" />
+</head>
+<body>
+  <audio id="bgm" loop autoplay>
+    <source src="zulfaan.mpeg" type="audio/mpeg">
+  </audio>
+  <button id="muteBtn">🔈 Pause Music</button>
+
+  <div id="scene">
+    <canvas id="stars"></canvas>
+ <div class="moon"></div>
+
+    <div class="diary">
+      <div class="spirals">
+        <div class="spiral" style="top:40px"></div>
+        <div class="spiral" style="top:100px"></div>
+        <div class="spiral" style="top:160px"></div>
+        <div class="spiral" style="top:220px"></div>
+        <div class="spiral" style="top:280px"></div>
+      </div>
+      <div class="page" id="page">
+        <div class="content" id="content"></div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="charming-button" id="prev" >⬅️ Previous</button>
+      <button class="charming-button" id="next" >Next ➡️</button>
+    </div>
+  </div>
+
+  <script src="diary.js"></script>
+</body>
+</html>
